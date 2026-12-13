@@ -35,4 +35,4 @@ Kaka Card虚拟卡仅需Email邮箱注册，支持USDT充值，无需KYC，免�
 
 ![Kaka Card虚拟信用卡平台界面展示](kaka-transaction.jpg)
 
-
+**[关于Kaka Card虚拟卡平台的详细介绍](https://kakacard.vccbus.com/)**
